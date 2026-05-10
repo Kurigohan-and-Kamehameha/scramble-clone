@@ -1,0 +1,9 @@
+.vs/
+.vscode/
+
+dist/Scramble*
+dist/T*
+
+build/
+
+include/
